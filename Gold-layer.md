@@ -61,3 +61,15 @@ display(
     saved_gold.orderBy(col("total_views").desc())
 )
 
+<img width="731" height="677" alt="image" src="https://github.com/user-attachments/assets/4dd3fe2e-1079-42be-bd82-7218c5934c0d" />
+
+
+
+<img width="351" height="372" alt="image" src="https://github.com/user-attachments/assets/df068e86-8309-4542-afe9-21293cb9a19c" />
+
+
+
+
+
+
+
